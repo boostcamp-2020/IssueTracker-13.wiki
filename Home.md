@@ -4,12 +4,5 @@
 > 기간 : 2020/10/26 ~ 2020/11/13 <br>
 > 팀원: S002_강병민, S048_전재열, J074_박동현, J083_박인서, J105_신준수 <br>
 
-## Project
-
-
-## 요구사항
-### Front-End
-
-### Back-End
-
 ## Wiki Page
+- [요구사항](https://github.com/boostcamp-2020/IssueTracker-13/wiki/요구사항)
