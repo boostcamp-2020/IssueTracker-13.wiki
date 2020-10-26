@@ -4,4 +4,5 @@
 > 팀원: S002_강병민, S048_전재열, J074_박동현, J083_박인서, J105_신준수 <br>
 
 ## Wiki Page
+- [회의록](https://github.com/boostcamp-2020/IssueTracker-13/wiki/회의록)
 - [요구사항](https://github.com/boostcamp-2020/IssueTracker-13/wiki/요구사항)
