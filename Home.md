@@ -6,3 +6,4 @@
 ## Wiki Page
 - [회의록](https://github.com/boostcamp-2020/IssueTracker-13/wiki/회의록)
 - [요구사항](https://github.com/boostcamp-2020/IssueTracker-13/wiki/요구사항)
+- [팀그라운드룰](https://github.com/boostcamp-2020/IssueTracker-13/wiki/팀그라운드룰)
