@@ -5,10 +5,11 @@
 
 ## Wiki Page
 - [회의록](https://github.com/boostcamp-2020/IssueTracker-13/wiki/회의록)
+- [일일 스크럼]()
 - [요구사항](https://github.com/boostcamp-2020/IssueTracker-13/wiki/요구사항)
 - [팀그라운드룰](https://github.com/boostcamp-2020/IssueTracker-13/wiki/팀그라운드룰)
 - 코딩컨벤션
   - [JavaScript](https://github.com/boostcamp-2020/IssueTracker-13/wiki/JavaScriptCodingConvention)
   - [Swift](https://github.com/boostcamp-2020/IssueTracker-13/wiki/SwiftCodingConvention)
 - [Backend API 명세](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Backend-API-%EB%AA%85%EC%84%B8)
-- [Project Backlog - TBD]()
+- [요구사항목록 - Backlog - 링크TBD]()
