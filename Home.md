@@ -12,4 +12,3 @@
   - [JavaScript](https://github.com/boostcamp-2020/IssueTracker-13/wiki/JavaScriptCodingConvention)
   - [Swift](https://github.com/boostcamp-2020/IssueTracker-13/wiki/SwiftCodingConvention)
 - [Backend API 명세](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Backend-API-%EB%AA%85%EC%84%B8)
-- [요구사항목록 - Backlog - 링크TBD]()
