@@ -9,7 +9,7 @@ React - Airbnb React Convention 따름
 - [https://github.com/airbnb/javascript/tree/master/react](https://github.com/airbnb/javascript/tree/master/react)
 - [https://airbnb.io/javascript/react/](https://airbnb.io/javascript/react/)
 
-### JavaScript Convention
+### EsLint Settings File
 
 ```jsx
 module.exports = {
@@ -51,7 +51,7 @@ module.exports = {
 };
 ```
 
-### module
+### Module Convention
 
 Backend: CommonJS (require문)
 
