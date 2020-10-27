@@ -1,0 +1,44 @@
+## issues
+
+URL: /issues
+
+### GET
+- IssueList에 필요한 데이터 전체 가져오기
+- URL queryString으로 필터와 검색 조건을 전달
+- URL 예시: /issues?q=is:open author:junsushin-dev label:enhancement milestone:"이슈 생성 화면까지 만들기 " assignee:junsushin-dev 
+- URL 예시(escaped): /issues?q=is%3Aopen+author%3Ajunsushin-dev+label%3Aenhancement+milestone%3A"이슈+생성+화면까지+만들기+"+assignee%3Ajunsushin-dev
+- JSON 예시
+```
+{
+  issues: [
+    {
+      id: 1,
+      title: "",
+      preview: "",
+      milestone: "1주차 마일스톤",
+      labels: [
+        {
+          title: "iOS",
+          color: "#111111",
+          background-color: "#222222",
+        },
+      ],
+      author: "junsu",
+      assignees: [
+        {
+          name: "santa",
+          img: "xxx.png",
+        }
+      ],
+      isOpen: true,
+      createdAt: "2019-10-27 19:11:24",
+    },
+  ]
+}
+```
+
+### POST
+
+### PUT
+
+### DELETE
