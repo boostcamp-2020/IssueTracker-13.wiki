@@ -1,10 +1,19 @@
-### Filename Convention
+## Filename Convention
 
 파일명: (Upper)camelCase(JS) / UpperCamelCase(iOS)
 
 폴더명: camelCase(JS) / UpperCamelCase(iOS)
 
-React - Airbnb React Convention 따름 
+## JavaScript Convention
+
+### Module Convention
+
+Backend: CommonJS (require문)
+
+Frontend: ES Module (import ~ export ~)
+
+### React
+Airbnb React Convention 따름 
 
 - [https://github.com/airbnb/javascript/tree/master/react](https://github.com/airbnb/javascript/tree/master/react)
 - [https://airbnb.io/javascript/react/](https://airbnb.io/javascript/react/)
@@ -51,12 +60,5 @@ module.exports = {
 };
 ```
 
-### Module Convention
-
-Backend: CommonJS (require문)
-
-Frontend: ES Module (import ~ export ~)
-
-### CSS 
-css-in-js 사용
+## CSS 
 lint 규칙 필요해지면 추후 논의
