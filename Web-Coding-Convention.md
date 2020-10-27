@@ -60,5 +60,5 @@ module.exports = {
 };
 ```
 
-## CSS 
+## CSS Convention
 lint 규칙 필요해지면 추후 논의
