@@ -5,7 +5,7 @@
 
 ## Wiki Page
 - [주간 스프린트 회의록](https://github.com/boostcamp-2020/IssueTracker-13/wiki/회의록)
-- [일일 스크럼 기록]()
+- [일일 스크럼 & 회고](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%9D%BC%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-&-%ED%9A%8C%EA%B3%A0)
 - [요구사항](https://github.com/boostcamp-2020/IssueTracker-13/wiki/요구사항)
 - [팀그라운드룰](https://github.com/boostcamp-2020/IssueTracker-13/wiki/팀그라운드룰)
 - 코딩컨벤션
