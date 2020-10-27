@@ -9,4 +9,4 @@
 - [팀그라운드룰](https://github.com/boostcamp-2020/IssueTracker-13/wiki/팀그라운드룰)
 - 코딩컨벤션
   - [JavaScript](https://github.com/boostcamp-2020/IssueTracker-13/wiki/JavaScriptCodingConvention)
-  - [Swift]https://github.com/boostcamp-2020/IssueTracker-13/wiki/SwiftCodingConvention)
+  - [Swift](https://github.com/boostcamp-2020/IssueTracker-13/wiki/SwiftCodingConvention)
