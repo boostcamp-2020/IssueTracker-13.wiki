@@ -12,3 +12,16 @@
   - [JavaScript](https://github.com/boostcamp-2020/IssueTracker-13/wiki/JavaScriptCodingConvention)
   - [Swift](https://github.com/boostcamp-2020/IssueTracker-13/wiki/SwiftCodingConvention)
 - [Backend API 명세](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Backend-API-%EB%AA%85%EC%84%B8)
+
+## 페이지 담당자
+
+README.md - 준수
+홈페이지 - 인서님
+일일 스크럼 - 준수님
+일일 회고 - 재열님
+API 명세 - 재열님
+데모 관련 - 인서님
+주간 스프린트 계획 회의록 - 병민님
+주간 팀 회고 (긴거) - 병민님
+기술 공유(라이브러리) - 동현님
+개발 환경 - 동현님
