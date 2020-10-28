@@ -1,4 +1,4 @@
-### 커밋
+## 커밋
 
 커밋규칙:  [https://junwoo45.github.io/2020-02-06-commit_template/](https://junwoo45.github.io/2020-02-06-commit_template/)
 
@@ -37,7 +37,7 @@ ex. 클래스 만들고, constructor 만들고 1 commit → 메서드 당 1 comm
 # ------------------`
 ```
 
-### PR 컨벤션, 단위
+## PR 컨벤션, 단위
 
 [https://tv.naver.com/v/15355381](https://tv.naver.com/v/15355381) (16분 부터 PR에 대한 내용)
 
@@ -70,7 +70,7 @@ ex. 클래스 만들고, constructor 만들고 1 commit → 메서드 당 1 comm
 - B 클래스명은 괜찮은 지 궁금하다. 
 ```
 
-### 깃허브 활용 규칙
+## 깃허브 활용 규칙
 
 - git ignore (꼭 넣자)
 - [https://www.toptal.com/developers/gitignore](https://www.toptal.com/developers/gitignore)
@@ -105,7 +105,7 @@ ex. 클래스 만들고, constructor 만들고 1 commit → 메서드 당 1 comm
 
     Local: 본인 PC
 
-### merge
+## merge
 
 - rebase 아니고 merge로
 - iOS: 서로 1인 리뷰 통과하고 merge
@@ -113,7 +113,7 @@ ex. 클래스 만들고, constructor 만들고 1 commit → 메서드 당 1 comm
 - 하루 치 모아서 → 6~7시에 리뷰 및 merge
 - 1개이상 코멘트, 1개이상 **칭찬**
 
-### Issue & milestone & project
+## Issue & milestone & project
 
 - Issue 배분
     1. 주차별 Task Pool(=milestone)이 있고, 거기서 가져가면서 Pool을 끝내는 식으로
