@@ -18,22 +18,18 @@
 ### 📚 개발문서
 
 - [요구사항](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
-- backlog
-- 개발환경
+- [backlog](https://github.com/boostcamp-2020/IssueTracker-13/wiki/backlog)
+- [개발환경](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
 - [API 명세](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Backend-API-%EB%AA%85%EC%84%B8)
-- DB Model
+- [DB Model](https://github.com/boostcamp-2020/IssueTracker-13/wiki/DB-Model)
 
 ### 🔥 기술 공유
 
 - 1주차 기술공유
-- 2주차 기술공유
-- 3주차 기술공유
 
 ### 👏 데모
 
 - 1주차 데모
-- 2주차 데모
-- 3주차 데모
 
 ### 👨‍👨‍👦‍👦 팀원
 
