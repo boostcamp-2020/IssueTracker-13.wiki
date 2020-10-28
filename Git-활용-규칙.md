@@ -8,8 +8,6 @@ template을 이용하면 매우 편합니다!
 
 ex. 클래스 만들고, constructor 만들고 1 commit → 메서드 당 1 commit
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3552787e-f65e-423e-8b95-645b2f50e1aa/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3552787e-f65e-423e-8b95-645b2f50e1aa/Untitled.png)
-
 ```bash
 # <영어소문자타입>: <한글제목>
 
