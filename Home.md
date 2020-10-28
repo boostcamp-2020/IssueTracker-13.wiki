@@ -4,21 +4,20 @@
 
 ### 🤝 규칙
 
-- 팀 그라운드 규칙
+- [팀 그라운드 규칙](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%ED%8C%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
 - Git 활용 규칙
-- iOS 코딩 컨벤션
-- Web 코딩 컨벤션
+- [iOS 코딩 컨벤션](https://github.com/boostcamp-2020/IssueTracker-13/wiki/iOS-Coding-Convention)
+- [Web 코딩 컨벤션](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Web-Coding-Convention)
 
 ### 👣 활동
 
-- 주간 계획 (모든 주차의 Day1)
-- 주간 회고 (모든 주차의 Day5)
-- 일일 스크럼
-- 일일 회고
+- [주간 계획](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- 주간 회고
+- [일일 스크럼 & 회고](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%9D%BC%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-&-%ED%9A%8C%EA%B3%A0)
 
 ### 📚 개발문서
 
-- 요구사항
+- [요구사항](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 - backlog
 - 개발환경
 - [API 명세](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Backend-API-%EB%AA%85%EC%84%B8)
