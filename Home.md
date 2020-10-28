@@ -20,7 +20,7 @@
 - 요구사항
 - backlog
 - 개발환경
-- API 명세
+- [API 명세](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Backend-API-%EB%AA%85%EC%84%B8)
 - DB Model
 
 ### 🔥 기술 공유
