@@ -43,6 +43,9 @@ URL: /issues
 
 ### DELETE
 
+
+// 임시 
+## 기타 데이터 JSON
 ```
 // POST 성공
 Header Status Code: 200
