@@ -70,7 +70,7 @@ ex. 클래스 만들고, constructor 만들고 1 commit → 메서드 당 1 comm
 - B 클래스명은 괜찮은 지 궁금하다. 
 ```
 
-## 깃허브 활용 규칙
+## Git flow
 
 - git ignore (꼭 넣자)
 - [https://www.toptal.com/developers/gitignore](https://www.toptal.com/developers/gitignore)
