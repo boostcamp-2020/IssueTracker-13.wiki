@@ -24,6 +24,12 @@
 - [API 명세](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Backend-API-%EB%AA%85%EC%84%B8)
 - [DB Model](https://github.com/boostcamp-2020/IssueTracker-13/wiki/DB-Model)
 
+### 📖 참고자료
+
+- [공통 참고자료](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EA%B3%B5%ED%86%B5-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
+- [Web 참고자료](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Web-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
+- [iOS 참고자료](https://github.com/boostcamp-2020/IssueTracker-13/wiki/iOS-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
+
 ### 🔥 기술 공유
 
 - [1주차 기술공유](https://github.com/boostcamp-2020/IssueTracker-13/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
