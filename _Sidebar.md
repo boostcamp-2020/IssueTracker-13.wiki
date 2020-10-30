@@ -20,6 +20,12 @@
 - [주간 회고](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
 - [일일 스크럼 & 회고](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%9D%BC%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-&-%ED%9A%8C%EA%B3%A0)
 
+### 참고자료
+
+- [공통 참고자료](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EA%B3%B5%ED%86%B5-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
+- [Web 참고자료](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Web-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
+- [iOS 참고자료](https://github.com/boostcamp-2020/IssueTracker-13/wiki/iOS-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
+
 ### 개발문서
 
 - [요구사항](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
