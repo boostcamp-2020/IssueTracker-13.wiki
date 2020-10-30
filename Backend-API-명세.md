@@ -33,6 +33,28 @@ URL: /issues
       "isOpen": true,
       "createdAt": "2019-10-27 19:11:24"
     },
+    {
+      "id": 2,
+      "title": "issue2",
+      "preview": "",
+      "milestone": "1주차 마일스톤",
+      "labels": [
+        {
+          "title": "FE",
+          "color": "#222222",
+          "background-color": "#111111"
+        }
+      ],
+      "author": "passwd10",
+      "assignees": [
+        {
+          "name": "santa",
+          "img:": "xxx.png"
+        }
+      ],
+      "isOpen": true,
+      "createdAt": "2019-10-29 4:11:24"
+    }
   ]
 }
 ```
