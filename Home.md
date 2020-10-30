@@ -30,7 +30,7 @@
 
 ### 👏 데모
 
-- 1주차 데모
+- [1주차 데모](https://github.com/boostcamp-2020/IssueTracker-13/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8)
 
 ### 📎 즐겨찾기
 
