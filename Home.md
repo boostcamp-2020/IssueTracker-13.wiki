@@ -38,6 +38,10 @@
 
 - [1주차 데모](https://github.com/boostcamp-2020/IssueTracker-13/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8)
 
+### 피어세션
+
+- [1주차 피어세션]()
+
 ### 📎 즐겨찾기
 
 - [메모장 Notion](https://www.notion.so/26f7c9be1765487bbc27ab0658f1b9e6)
