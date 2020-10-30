@@ -10,28 +10,28 @@ URL: /issues
 - JSON 예시
 ```
 {
-  issues: [
+  "issues" : [
     {
-      id: 1,
-      title: "",
-      preview: "",
-      milestone: "1주차 마일스톤",
-      labels: [
+      "id": 1,
+      "title": "issue1",
+      "preview": "",
+      "milestone": "1주차 마일스톤",
+      "labels": [
         {
-          title: "iOS",
-          color: "#111111",
-          background-color: "#222222",
-        },
-      ],
-      author: "junsu",
-      assignees: [
-        {
-          name: "santa",
-          img: "xxx.png",
+          "title": "iOS",
+          "color": "#111111",
+          "background-color": "#222222"
         }
       ],
-      isOpen: true,
-      createdAt: "2019-10-27 19:11:24",
+      "author": "junsu",
+      "assignees": [
+        {
+          "name": "santa",
+          "img:": "xxx.png"
+        }
+      ],
+      "isOpen": true,
+      "createdAt": "2019-10-27 19:11:24"
     },
   ]
 }
@@ -71,20 +71,27 @@ Header Status Code: 4~ 5~
 
 // GET labels 이름중복 X
 {
-  labels: [
-    {
-      title: "iOS",
-      color: "#111111",
-      background-color: "#222222",
-    },
-  ],
+    "labels": [
+      {
+        "title": "iOS",
+        "color": "#111111",
+        "background-color": "#222222"
+      },
+      {
+        "title": "frontEnd",
+        "color": "#111111",
+        "background-color": "#222222"
+      },
+      {
+        "title": "backEnd",
+        "color": "#111111",
+        "background-color": "#222222"
+      }
+    ]
 }
 
 // GET milestones 이름중복 X
 {
-  milestones: [
-    "1주차 마일스톤",
-    "2주차 마일스톤",
-  ]
+  "milestones": ["1주차 마일스톤", "2주차 마일스톤"]
 }
 ```
