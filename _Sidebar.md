@@ -17,7 +17,7 @@
 
 - [주간 스프린트 계획 회의록
 ](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- 주간 회고
+- [주간 회고](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
 - [일일 스크럼 & 회고](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EC%9D%BC%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-&-%ED%9A%8C%EA%B3%A0)
 
 ### 개발문서
