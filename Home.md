@@ -41,7 +41,7 @@
 ### 📎 즐겨찾기
 
 - [메모장 Notion](https://www.notion.so/26f7c9be1765487bbc27ab0658f1b9e6)
-- [일일 이터레이션 Notion](https://www.notion.so/9bc207e1b62049db93b10cc2dd38d752?v=6c57ff58a7ec42909e3c3cab4c2fb8d3)
+- [이터레이션 Notion](https://www.notion.so/9bc207e1b62049db93b10cc2dd38d752?v=6c57ff58a7ec42909e3c3cab4c2fb8d3)
 - [backlog 스프레드시트](https://docs.google.com/spreadsheets/d/1GxlFUpd1l-Fg_U0eHAdl_YbJ3gezmRkm5j9qLafINrI/edit?ouid=114765572925657239445&usp=sheets_home&ths=true)
 
 ### 👨‍👨‍👦‍👦 팀원
