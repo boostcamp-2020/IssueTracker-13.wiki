@@ -9,4 +9,5 @@
 
 ## Test
 
+- [React Testing Library 사용하기](https://www.daleseo.com/react-testing-library/)
 - [enzyme vs react-testing-library](https://medium.com/@boyney123/my-experience-moving-from-enzyme-to-react-testing-library-5ac65d992ce)
