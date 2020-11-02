@@ -26,9 +26,9 @@ up, down을 정의하는 것은 사용자가 일일이 수동으로 함수를 �
 up이 수행한 작업을 취소시킬 수 있는 방법을 정의합니다. 테이블의 생성일 경우 반대로 테이블의 삭제, 열의 추가일 경우 열의 삭제, DataType의 변경일 경우 이전 DataType으로의 재변경을 정의하게 됩니다. 
 
 ### Seed
-Migration과 비슷하지만, DB 구조의 변경 대신 테스트(또는 샘플) 데이터의 생성과 삭제를 담당합니다. 
+Migration과 비슷하지만, DB 구조의 변경 대신 테스트(또는 샘플) 데이터의 생성과 삭제를 담당합니다. Seed는 수행한 기록이 DB에 저장되지 않기 때문에, 수행할 때마다 동일한 작업을 수행하고, 동일한 샘플 데이터를 매번 DB에 삽입하게 됩니다. 
 
-## Local에 development DB 세팅하기
+## Local에 Development DB 세팅하기
 
 ### 준비물
 - Local 환경의 MySQL Server
@@ -139,6 +139,52 @@ M:N 관계의 경우, 양쪽 테이블의 key를 복합키로 가지는 새로�
 - down
 
 ![manyToMany_down](https://i.imgur.com/Y9PmTbF.png)
+
+### Seed 생성
+```npx sequelize-cli seed:generate --name sample-user``` 명령어로 seeder 파일을 생성합니다. 
+
+seeder 파일 안에 샘플 데이터를 정의합니다. 
+```
+'use strict';
+
+module.exports = {
+  up: async (queryInterface, Sequelize) => {
+    await queryInterface.bulkInsert('Users', [{
+      userName: 'junsushin-dev',
+      password: 'junsushin-devpw',
+      profile: 'https://avatars3.githubusercontent.com/u/32405358?s=400&u=cbda272c344b4c9e35cc1ee452f0bc4eae7e34c3&v=4',
+      authType: 'local',
+      isDeleted: false,
+      createdAt: new Date(),
+      updatedAt: new Date(),
+    },
+    {
+      userName: 'parkdit94',
+      password: 'parkdit94pw',
+      profile: 'https://avatars1.githubusercontent.com/u/52442237?s=400&u=48c1ef65d9f5094f65f99e02dd1191656c57425f&v=4',
+      authType: 'local',
+      isDeleted: false,
+      createdAt: new Date(),
+      updatedAt: new Date(),
+    },
+    {
+      userName: 'passwd10',
+      password: 'pwsswd10pw',
+      profile: 'https://avatars0.githubusercontent.com/u/68668924?s=400&v=4',
+      authType: 'local',
+      isDeleted: false,
+      createdAt: new Date(),
+      updatedAt: new Date(),
+    }]);
+  },
+
+  down: async (queryInterface, Sequelize) => {
+    await queryInterface.bulkDelete('Users', null, {});
+  },
+};
+```
+
+```npx sequelize-cli db:seed:all``` 명령어를 이용해서 seeder의 데이터를 DB로 삽입합니다. 
 
 ## 참고자료
 - https://en.wikipedia.org/wiki/Schema_migration
