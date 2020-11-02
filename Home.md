@@ -33,6 +33,7 @@
 ### 🔥 기술 공유
 
 - [1주차 기술공유](https://github.com/boostcamp-2020/IssueTracker-13/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
+- [2주차 기술공유]()
 
 ### 👏 데모
 
