@@ -1,4 +1,4 @@
-## 로그인/회원가입
+## 로그인/회원가입(auth)
 
 ## 이슈목록(issues)
 
@@ -99,6 +99,29 @@
 ```
 </details>
 
+<details>
+<summary> (2) </summary>
+
+```json
+{
+  "description": "두번째 이슈입니다",
+  "UserId": 1,
+  "IssueId": 2
+}
+```
+</details>
+
+<details>
+<summary> (3) </summary>
+
+```json
+{
+  "id": 1,
+  "description": "레이블 전체 목록을 볼 수 있는게 어떨까요(수정)"
+}
+```
+</details>
+
 ## 사용자(User)
 
 ## 라벨(Label)
@@ -138,7 +161,6 @@
 | 전체조회 | GET | /api/milestones | - | - | (1) |
 | 추가 | POST | /api/milestones | - | (2) | `{"message": "success"}` |
 | 수정 | PUT | /api/milestones | - | (3) | `{"message": "success"}` |
-| 삭제 | DELETE | /api/milestones | - | (4) | `{"message": "success"}` |
 
 <details>
 <summary> (1) </summary>
