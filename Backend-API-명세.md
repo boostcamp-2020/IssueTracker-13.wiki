@@ -1,14 +1,19 @@
-## issues
+## 로그인/회원가입
 
-URL: /issues
+## 이슈목록
 
-### GET
-- IssueList에 필요한 데이터 전체 가져오기
-- URL queryString으로 필터와 검색 조건을 전달
-- URL 예시: /issues?q=is:open author:junsushin-dev label:enhancement milestone:"이슈 생성 화면까지 만들기 " assignee:junsushin-dev 
-- URL 예시(escaped): /issues?q=is%3Aopen+author%3Ajunsushin-dev+label%3Aenhancement+milestone%3A"이슈+생성+화면까지+만들기+"+assignee%3Ajunsushin-dev
-- JSON 예시
-```
+| 의도 | method | URL | query params | request(body) | response(body) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 전체조회 | GET | /api/issues | - | - | |
+| 조건조회 | GET | /api/issues | ?isOpen=true&author=junsushin&label=iOS&milestone=1주차iOS | - | |
+| 추가 | POST | /api/issues | - | | `{"message": "success"}` |
+| 수정 | PUT | /api/issues | - | | `{"message": "success"}` |
+| 삭제 | DELETE | /api/issues | - | | `{"message": "success"}` |
+
+<details>
+<summary> 이슈목록 전체조회 json <strong>GET /api/issues</strong> </summary>
+
+```json
 {
   "issues" : [
     {
@@ -58,35 +63,44 @@ URL: /issues
   ]
 }
 ```
+</details>
 
-### POST
+## 이슈상세
 
-### PUT
+- /api/comments
+- /api/users
 
-### DELETE
+## User
 
+## Label
 
-// 임시 
-## 기타 데이터 JSON
-```
+- /api/labels
+
+## Milestone
+
+- /api/milestones
+
+## 기타 데이터
+
+```json
 // POST 성공
 Header Status Code: 200
 {
-  message: 'insert success'
+  "message": "insert success"
 }
 
 Header Status Code: 4~ 5~
 // POST 에러
 {
-  message: 'same name already exists'
+  "message": "same name already exists"
 }
 
 // GET users
 {
-  users: [
+  "users": [
     {
-      name: "santa",
-      img: "xxx.png",
+      "name": "santa",
+      "img": "xxx.png",
     }
   ]
 }
@@ -117,9 +131,3 @@ Header Status Code: 4~ 5~
   "milestones": ["1주차 마일스톤", "2주차 마일스톤"]
 }
 ```
-
-## Comments (이슈상세페이지에서 사용)
-
-### 이슈의 comment 전부 가져오기 : Get `api/comments?issueId=1`
-### comment 추가하기 : Post `api/comments`
-### comment 수정하기 : Put `api/comments`
