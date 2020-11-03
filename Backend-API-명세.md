@@ -5,7 +5,7 @@
 | 의도 | method | URL | query params | request(body) | response(body) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 전체조회 | GET | /api/issues | - | - | |
-| 조건조회 | GET | /api/issues | ?isOpen=true&author=junsushin&label=iOS&milestone=1주차iOS | - | |
+| 조건조회 | GET | /api/issues | `?isOpen=true&author=junsushin&label=iOS&milestone=1주차iOS` | - | |
 | 추가 | POST | /api/issues | - | | `{"message": "success"}` |
 | 수정 | PUT | /api/issues | - | | `{"message": "success"}` |
 | 삭제 | DELETE | /api/issues | - | | `{"message": "success"}` |
