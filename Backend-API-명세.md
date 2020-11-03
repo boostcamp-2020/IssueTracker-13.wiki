@@ -1,17 +1,17 @@
 ## 로그인/회원가입
 
-## 이슈목록
+## 이슈목록(issues)
 
-| 의도 | method | URL | query params | request(body) |
-|:---:|:---:|:---:|:---:|:---:|
-| 전체조회 | GET | /api/issues | - | - | 
-| 조건조회 | GET | /api/issues | `?isOpen=true&author=junsushin&label=iOS&milestone=1주차iOS` | - | 
-| 추가 | POST | /api/issues | - | | 
-| 수정 | PUT | /api/issues | - | |
-| 삭제 | DELETE | /api/issues | - | | 
+| 의도 | method | URL | query params | request(body) | response(body) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 전체조회 | GET | /api/issues | - | - | (1) |
+| 조건조회 | GET | /api/issues | ?isOpen=true&author=junsushin&label=iOS&milestone=1주차iOS | - | (2) |
+| 추가 | POST | /api/issues | - | (3) | `{"message": "success"}` |
+| 수정 | PUT | /api/issues | - | (4) | `{"message": "success"}` |
+| 삭제 | DELETE | /api/issues | - | (5) | `{"message": "success"}` |
 
 <details>
-<summary> 이슈목록 전체조회 json <strong>GET /api/issues</strong> </summary>
+<summary> (1) </strong> </summary>
 
 ```json
 {
@@ -65,20 +65,145 @@
 ```
 </details>
 
-## 이슈상세
+## Comment
 
-- /api/comments
-- /api/users
+| 의도 | method | URL | query params | request(body) | response(body) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 전체조회 | GET | /api/comments | ?issueId=1 | - | (1) |
+| 추가 | POST | /api/comments | - | (2) | `{"message": "success"}` |
+| 수정 | PUT | /api/comments | - | (3) | `{"message": "success"}` |
+| 삭제 | DELETE | /api/comments | - | (4) | `{"message": "success"}` |
 
-## User
+<details>
+<summary> (1) </summary>
 
-## Label
+```json
+[
+    {
+        "id": 1,
+        "description": "레이블 전체 목록을 볼 수 있는게 어떨까요(수정)",
+        "createdAt": "2020-11-03T04:35:19.000Z",
+        "updatedAt": "2020-11-03T11:59:29.000Z",
+        "UserId": 1,
+        "IssueId": 1
+    },
+    {
+        "id": 2,
+        "description": "긍정적인 기능이네요",
+        "createdAt": "2020-11-03T04:35:19.000Z",
+        "updatedAt": "2020-11-03T04:35:19.000Z",
+        "UserId": 2,
+        "IssueId": 1
+    }
+]
+```
+</details>
 
-- /api/labels
+## 사용자(User)
 
-## Milestone
+## 라벨(Label)
 
-- /api/milestones
+| 의도 | method | URL | query params | request(body) | response(body) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 전체조회 | GET | /api/labels | - | - | (1) |
+| 추가 | POST | /api/labels | - | (2) | `{"message": "success"}` |
+| 수정 | PUT | /api/labels | - | (3) | `{"message": "success"}` |
+| 삭제 | DELETE | /api/labels | - | (4) | `{"message": "success"}` |
+
+<details>
+<summary> (1) </summary>
+
+</details>
+
+<details>
+<summary> (2) </summary>
+
+</details>
+
+<details>
+<summary> (3) </summary>
+
+</details>
+
+<details>
+<summary> (4) </summary>
+
+</details>
+
+
+## 마일스톤(Milestone)
+
+| 의도 | method | URL | query params | request(body) | response(body) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 전체조회 | GET | /api/milestones | - | - | (1) |
+| 추가 | POST | /api/milestones | - | (2) | `{"message": "success"}` |
+| 수정 | PUT | /api/milestones | - | (3) | `{"message": "success"}` |
+| 삭제 | DELETE | /api/milestones | - | (4) | `{"message": "success"}` |
+
+<details>
+<summary> (1) </summary>
+
+```json
+[
+    {
+        "id": 1,
+        "title": "1주차 - Web",
+        "description": "1주차 Web Milestone",
+        "dueDate": "2020-10-30T00:00:00.000Z",
+        "isDeleted": false,
+        "createdAt": "2020-11-03T04:35:19.000Z",
+        "updatedAt": "2020-11-03T06:27:42.000Z"
+    },
+    {
+        "id": 2,
+        "title": "1주차 - iOS",
+        "description": "1주차 iOS Milestone",
+        "dueDate": "2020-10-30T00:00:00.000Z",
+        "isDeleted": false,
+        "createdAt": "2020-11-03T04:35:19.000Z",
+        "updatedAt": "2020-11-03T04:35:19.000Z"
+    },
+]
+```
+</details>
+
+<details>
+<summary> (2) </summary>
+
+```json
+{
+  "id": 1,
+  "title": "2주차 - Web",
+  "description": "2주차 Web Milestone",
+  "dueDate": "2020-12-30T00:00:00.000Z",
+  "isDeleted": false
+}
+```
+</details>
+
+<details>
+<summary> (3) </summary>
+
+```json
+{
+  "title": "2주차 - Web",
+  "description": "2주차 Web Milestone",
+  "dueDate": "2020-12-30T00:00:00.000Z",
+  "isDeleted": false
+}
+```
+</details>
+
+<details>
+<summary> (4) </summary>
+
+```json
+{
+  "id": 1
+}
+```
+</details>
+
 
 ## 기타 데이터
 
