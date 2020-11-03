@@ -117,3 +117,9 @@ Header Status Code: 4~ 5~
   "milestones": ["1주차 마일스톤", "2주차 마일스톤"]
 }
 ```
+
+## Comments (이슈상세페이지에서 사용)
+
+### 이슈의 comment 전부 가져오기 : Get `api/comments?issueId=1`
+### comment 추가하기 : Post `api/comments`
+### comment 수정하기 : Put `api/comments`
