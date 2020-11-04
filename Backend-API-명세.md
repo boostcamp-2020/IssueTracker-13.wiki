@@ -6,10 +6,10 @@
 |   의도   | method |     URL     |                     query params                    | request(body) |     response(body)    |
 |:--------:|:------:|:-----------:|:---------------------------------------------------:|:-------------:|:---------------------:|
 | 전체조회 |   GET  | /api/issues |                          -                          |       -       |          (1)          |
-| 조건조회 |   GET  | /api/issues |  (a) |       -       |          (2)          |
-|   추가   |  POST  | /api/issues |                          -                          |      (3)      | {"message":"success"} |
-|   수정   |   PUT  | /api/issues |                          -                          |      (4)      | {"message":"success"} |
-|   삭제   |   DEL  | /api/issues |                          -                          |      (5)      | {"message":"success"} |
+| 조건조회 |   GET  | /api/issues |  (a) |       -       |          (1)          |
+|   추가   |  POST  | /api/issues |                          -                          |      (2)      | {"message":"success"} |
+|   수정   |   PUT  | /api/issues |                          -                          |      (3)      | {"message":"success"} |
+|   삭제   |   DEL  | /api/issues |                          -                          |      (4)      | {"message":"success"} |
 
 - (a) ?isOpen=true&author=junsu&label=iOS&milestone=1주차 [isOpen, author, label, milestone 관련 query만 가능]
 <details>
