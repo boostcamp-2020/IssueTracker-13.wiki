@@ -136,7 +136,8 @@
 
 <details>
 <summary> (1) </summary>
-```
+
+```json
 [
     {
         "id": 1,
@@ -165,7 +166,8 @@
 
 <details>
 <summary> (2) </summary>
-```
+
+```json
 {
   "title": "BE",
   "description": "Backend",
@@ -177,7 +179,8 @@
 
 <details>
 <summary> (3) </summary>
-```
+
+```json
 {
   "id": 1,
   "title": "BE", // Optional
@@ -190,6 +193,7 @@
 
 <details>
 <summary> (4) </summary>
+
 ```
 {
   "id": 1,
