@@ -63,7 +63,6 @@
 | 전체조회 | GET | /api/comments | ?issueId=1 | - | (1) |
 | 추가 | POST | /api/comments | - | (2) | `{"message": "success"}` |
 | 수정 | PUT | /api/comments | - | (3) | `{"message": "success"}` |
-| 삭제 | DELETE | /api/comments | - | (4) | `{"message": "success"}` |
 
 <details>
 <summary> (1) </summary>
@@ -199,6 +198,7 @@
 | 전체조회 | GET | /api/milestones | - | - | (1) |
 | 추가 | POST | /api/milestones | - | (2) | `{"message": "success"}` |
 | 수정 | PUT | /api/milestones | - | (3) | `{"message": "success"}` |
+| 삭제 | DELETE | /api/milestones | - | (4) | `{"message": "success"}` |
 
 <details>
 <summary> (1) </summary>
