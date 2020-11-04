@@ -136,22 +136,65 @@
 
 <details>
 <summary> (1) </summary>
-
+```
+[
+    {
+        "id": 1,
+        "title": "enhancement",
+        "description": "New feature or request",
+        "color": "#000000",
+        "backgroundColor": "#a2eeef"
+    },
+    {
+        "id": 2,
+        "title": "bug",
+        "description": "Something isn't working",
+        "color": "#FFFFFF",
+        "backgroundColor": "#d73a4a"
+    },
+    {
+        "id": 3,
+        "title": "documentation",
+        "description": "Improvements or additions to documentation",
+        "color": "#FFFFFF",
+        "backgroundColor": "#0075ca"
+    }
+]
+```
 </details>
 
 <details>
 <summary> (2) </summary>
-
+```
+{
+  "title": "BE",
+  "description": "Backend",
+  "color": "#000000",
+  "backgroundColor": "#05932e"
+}
+```
 </details>
 
 <details>
 <summary> (3) </summary>
-
+```
+{
+  "id": 1,
+  "title": "BE", // Optional
+  "description": "Backend", // Optional
+  "color": "#000000", // Optional
+  "backgroundColor": "#05932e" // // Optional
+}
+```
 </details>
 
 <details>
 <summary> (4) </summary>
-
+```
+{
+  "id": 1,
+}
+```
 </details>
 
 
