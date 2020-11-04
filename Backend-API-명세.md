@@ -6,11 +6,12 @@
 |   의도   | method |     URL     |                     query params                    | request(body) |     response(body)    |
 |:--------:|:------:|:-----------:|:---------------------------------------------------:|:-------------:|:---------------------:|
 | 전체조회 |   GET  | /api/issues |                          -                          |       -       |          (1)          |
-| 조건조회 |   GET  | /api/issues | ?isOpen=true&author=junsu&label=iOS&milestone=1주차 |       -       |          (2)          |
+| 조건조회 |   GET  | /api/issues |  (0) |       -       |          (2)          |
 |   추가   |  POST  | /api/issues |                          -                          |      (3)      | {"message":"success"} |
 |   수정   |   PUT  | /api/issues |                          -                          |      (4)      | {"message":"success"} |
 |   삭제   |   DEL  | /api/issues |                          -                          |      (5)      | {"message":"success"} |
 
+- (0) ?isOpen=true&author=junsu&label=iOS&milestone=1주차
 <details>
 <summary> (1) </strong> </summary>
 
