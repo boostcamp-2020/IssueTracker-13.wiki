@@ -180,13 +180,13 @@
 <details>
 <summary> (3) </summary>
 
-```json
+```javascript
 {
   "id": 1,
   "title": "BE", // Optional
   "description": "Backend", // Optional
   "color": "#000000", // Optional
-  "backgroundColor": "#05932e" // // Optional
+  "backgroundColor": "#05932e" // Optional
 }
 ```
 </details>
