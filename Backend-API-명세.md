@@ -12,6 +12,7 @@
 |   삭제   |   DEL  | /api/issues |                          -                          |      (4)      | {"message":"success"} |
 
 - (a) ?isOpen=true&author=junsu&label=iOS&milestone=1주차 [isOpen, author, label, milestone 관련 query만 가능]
+
 <details>
 <summary> (1) </strong> </summary>
 
@@ -53,6 +54,20 @@
         ]
     }
 ]
+```
+</details>
+
+<details>
+<summary> (2) </strong> </summary>
+
+```json
+{
+    "title": "[#1] 첫번째 이슈입니다",
+    "preview": "preview 입니당",
+    "assignee": "passwd10",
+    "labelIds": [1, 2],
+    "MilestoneId": 1
+}
 ```
 </details>
 
