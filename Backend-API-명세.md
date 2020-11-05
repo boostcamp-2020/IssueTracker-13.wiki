@@ -50,7 +50,7 @@
 |   수정   |   PUT  | /api/issues |                          -                          |      (3)      | {"message":"success"} |
 |   삭제   |   DEL  | /api/issues |                          -                          |      (4)      | {"message":"success"} |
 
-- (a) ?isOpen=true&author=junsu&label=iOS&milestone=1주차 [isOpen, author, label, milestone 관련 query만 가능]
+- (a) ?isOpen=true&author=junsu&label=iOS&milestone=1주차&commentator=junsu [isOpen, author, label, milestone, comment 관련 query만 가능]
 
 <details>
 <summary> (1) </strong> </summary>
