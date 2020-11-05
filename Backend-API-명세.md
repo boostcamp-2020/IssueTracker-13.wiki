@@ -1,5 +1,44 @@
 ## 로그인/회원가입(auth)
 
+|   의도   | method |     URL     |                     query params                    | request(body) |     response(body)    |
+|:--------:|:------:|:-----------:|:---------------------------------------------------:|:-------------:|:---------------------:|
+| 회원가입 |   POST  | /api/auth/signUp |-| (1) | (3)
+| 로그인 |   POST  | /api/auth/signIn | - | (2) |(3)|
+|   GitHub 회원가입   |   GET  | /api/auth/github |                          -                          |      -      | GitHub 인증페이지 리디렉션 |
+|   GitHub 로그인   |   GET  | /api/auth/github |                    authtoken       |      -      | (3) |
+
+<details>
+<summary> (1) - 회원가입 request body </strong> </summary>
+
+```javascript
+//apple
+{"authType":"apple", "email": "a@a.com", "name": "junsushin-dev", "appleIdentifier": "000879.axbdedc" }
+
+//local
+{"authType":"local", "email": "a@a.com", "name": "junsushin-dev", "password": "1234" }
+```
+</details>
+<details>
+<summary> (2) - 로그인 request body </strong> </summary>
+
+```javascript
+//apple
+{"authType":"apple", "appleIdentifier": "12341234.abc" }
+
+//local
+{"authType":"local", "email": "a@a.com", "password": "1234" }
+```
+</details>
+<details>
+<summary> (3) - response body </strong> </summary>
+
+```javascript
+{"name":"junsushin-dev", "profile": "xxx.png", token": "jwtabcdefg123"  }
+```
+
+</details>
+
+![](https://i.imgur.com/aALC8da.png)
 
 
 ## 이슈목록(issues)
