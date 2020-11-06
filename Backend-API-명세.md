@@ -171,6 +171,7 @@
 </details>
 
 ## 사용자(User)
+
 | 의도 | method | URL | query params | request(body) | response(body) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 전체조회 | GET | /api/users | - | - | (1) |
@@ -199,6 +200,7 @@
 ]
 ```
 </details>
+
 <details>
 <summary> (2) </summary>
 
@@ -207,9 +209,10 @@
     "id":2,
     "userName":"parkdit944"
 }
-'''
+```
+
 </details>
-</details>
+
 <details>
 <summary> (3) </summary>
 
@@ -217,8 +220,9 @@
 {
     "id":2,
 }
-'''
+```
 </details>
+
 ## 라벨(Label)
 
 | 의도 | method | URL | query params | request(body) | response(body) |
