@@ -264,19 +264,17 @@
         "title": "1주차 - Web",
         "description": "1주차 Web Milestone",
         "dueDate": "2020-10-30T00:00:00.000Z",
-        "isDeleted": false,
-        "createdAt": "2020-11-03T04:35:19.000Z",
-        "updatedAt": "2020-11-03T06:27:42.000Z"
+        "allIssueCount": 4,
+        "closedIssueCount": 0
     },
     {
         "id": 2,
         "title": "1주차 - iOS",
         "description": "1주차 iOS Milestone",
         "dueDate": "2020-10-30T00:00:00.000Z",
-        "isDeleted": false,
-        "createdAt": "2020-11-03T04:35:19.000Z",
-        "updatedAt": "2020-11-03T04:35:19.000Z"
-    },
+        "allIssueCount": 1,
+        "closedIssueCount": 0
+    }
 ]
 ```
 </details>
