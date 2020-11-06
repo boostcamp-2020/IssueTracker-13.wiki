@@ -199,7 +199,26 @@
 ]
 ```
 </details>
+<details>
+<summary> (2) </summary>
 
+```json
+{
+    "id":2,
+    "userName":"parkdit944"
+}
+'''
+</details>
+</details>
+<details>
+<summary> (3) </summary>
+
+```json
+{
+    "id":2,
+}
+'''
+</details>
 ## 라벨(Label)
 
 | 의도 | method | URL | query params | request(body) | response(body) |
