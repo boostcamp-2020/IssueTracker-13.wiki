@@ -5,9 +5,13 @@
 HTTP is an application protocol used to transfer data from a server to a client, such as a web browser or an iOS app. HTTP defines several request methods that the client uses to indicate the desired action. For example:
 
 GET: Retrieves data, such as a web page, but doesn’t alter any data on the server.
+
 HEAD: Identical to GET, but only sends back the headers and not the actual data.
+
 POST: Sends data to the server. Use this, for example, when filling a form and clicking submit.
+
 PUT: Sends data to the specific location provided. Use this, for example, when updating a user’s profile.
+
 DELETE: Deletes data from the specific location provided
 
 REST, or REpresentational State Transfer, is a set of rules for designing consistent web APIs. REST has several architecture rules that enforce standards like not persisting states across requests, making requests cacheable and providing uniform interfaces. This makes it easy for app developers to integrate the API into their apps without having to track the state of data across requests.
