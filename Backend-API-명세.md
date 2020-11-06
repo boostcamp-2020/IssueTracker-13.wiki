@@ -38,8 +38,12 @@
 
 </details>
 
+<details>
+<summary> 통신 흐름 </summary>
+
 ![](https://i.imgur.com/aALC8da.png)
 
+</details>
 
 ## 이슈목록(issues)
 |   의도   | method |     URL     |                     query params                    | request(body) |     response(body)    |
