@@ -1,5 +1,9 @@
 # Web 참고자료
 
+## JavaScript
+
+- [map에서 promise가 동작하지 않을 때](https://velog.io/@minsangk/2019-09-06-0209-%EC%9E%91%EC%84%B1%EB%90%A8-eik06xy8mm)
+
 ## React
 
 - [리엑트 내부동작 순서](https://pro-self-studier.tistory.com/40)
