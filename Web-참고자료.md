@@ -10,6 +10,7 @@
 - [컴포넌트 렌더링 시점](https://code-masterjung.tistory.com/m/67)
 - [React 렌더링 이해 및 최적화 (With Hook)](https://medium.com/vingle-tech-blog/react-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-f255d6569849)
 - [usememo vs usecallback](https://kentcdodds.com/blog/usememo-and-usecallback)
+- [container-presentational pattern](https://medium.com/@lyhlg0201/react-container-presentational-1bbc701b7fd4)
 
 ## Test
 
