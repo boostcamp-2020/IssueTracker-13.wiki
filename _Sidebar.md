@@ -36,8 +36,21 @@
 
 ### 기술 공유
 
-- [1주차 기술공유](https://github.com/boostcamp-2020/IssueTracker-13/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
-- [2주차 기술공유](https://github.com/boostcamp-2020/IssueTracker-13/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
+<details>
+<summary>
+<a href="https://github.com/boostcamp-2020/IssueTracker-13/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0">1주차 기술공유</a>
+</summary>
+
+</details>
+
+<details>
+<summary>
+<a href="https://github.com/boostcamp-2020/IssueTracker-13/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0">2주차 기술공유</a>
+</summary>
+
+  - [Sequelize-CLI & Migration 이해하기](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Sequelize-CLI-&-Migration-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)
+  - [Sign in with Apple](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Sign-in-with-Apple)
+</details>
 
 ### 데모
 
