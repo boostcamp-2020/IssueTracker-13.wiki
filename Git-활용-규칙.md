@@ -91,13 +91,12 @@ ex. 클래스 만들고, constructor 만들고 1 commit → 메서드 당 1 comm
     1. repo를 본인 계정으로 fork하고
     2. fork된 repo의 develop에서 새로운 feature 브랜치 생성
     3. feature 개발
-    4. feature 브랜치를 본인 계정의 develop으로 merge
-    5. 이 상태에서 본인계정: develop → 부캠계정: develop으로 PR
-    6. PR 리뷰 → merge
-    7. 부캠계정:develop에서 취합
-    8. 목요일 저녁에 부캠계정:develop을 부캠계정:master로 배포
-    9. nCloud API 서버 → 금요일 날 변경
-    10. 핫픽스도 비슷한 방식으로
+    4. 이 상태에서 본인계정: feature/xxx → 부캠계정: develop으로 PR
+    5. PR 리뷰 → merge
+    6. 부캠계정:develop에서 취합
+    7. 목요일 저녁에 부캠계정:develop을 부캠계정:master로 배포
+    8. nCloud API 서버 → 금요일 날 변경
+    9. 핫픽스도 비슷한 방식으로
 
     ### Branch 용어통일
 
