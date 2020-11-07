@@ -73,7 +73,7 @@ backend.yml 파일도 secrets 값을 이용하도록 스크립트를 바꾸어 �
 
 ![CI_test_success](https://i.imgur.com/hoSqF6V.png)
 
-추후 이 pull_request_target 이라는 키워드의 설명이 [GitHub Actions 공식 Documenation](https://docs.github.com/en/free-pro-team@latest/actions/reference/events-that-trigger-workflows#pull_request_target)에 있었다는 사실을 알게 되었다. 아무리 google에 물어보고, stackoverflow를 뒤져도 나오지 않는 답은 결국 **공식 Documentation**에 있었던 것이다. 
+추후 이 pull_request_target 이라는 키워드의 설명이 [GitHub Actions 공식 Documentation](https://docs.github.com/en/free-pro-team@latest/actions/reference/events-that-trigger-workflows#pull_request_target)에 있었다는 사실을 알게 되었다. 아무리 google에 물어보고, stackoverflow를 뒤져도 나오지 않는 답은 결국 **공식 Documentation**에 있었던 것이다. 
 
 또 한번 다시 공식 Documentation의 중요성과, stackoverflow도 결국 모든 답변을 가지고 있는 것이 아니라는 교훈을 얻을 수 있었다. 결국 나와 동일한 문제상황을 겪은 사람에 의존해서 해결하는 방법은 정말 처음보는 문제를 해결하는 데는 아무 도움을 줄 수 없다. 
 
