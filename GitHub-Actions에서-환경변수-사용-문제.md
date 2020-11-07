@@ -20,7 +20,7 @@
 ## 해결과정
 이미 build와 lint에 대해서 GitHub Actions를 통한 CI 환경이 갖추어진 상황에서, Backend API가 완성됨에 따라서 작성된 endpoint 테스트에 대한 test CI를 추가할 필요성이 생겼다. 최초에 backend.yml 파일에 npm run test 스크립트를 추가한 이후 아래와 같은 오류가 발생했다. 
 
-![CI_error](https://i.imgur.com/uKMUvdW.png)
+![CI_error](https://i.imgur.com/HRIQuvS.png)
 
 Backend에서는 현재 GitHub Oauth 로그인을 위해서 Client ID와 Client Secret을 사용하고 있다. 외부에 노출되면 안되는 값이기 때문에 .env 파일로 로컬에서 관리하고 process.env 로 접근하고 있다. GitHub Actions는 나의 로컬 컴퓨터가 아니고, GitHub가 제공한 환경에서 구동되고 이 환경에는 .env 파일과 그 안의 환경변수들이 없기 때문에 문제가 발생한 것이라고 파악했다. 
 
@@ -36,22 +36,24 @@ Backend에서는 현재 GitHub Oauth 로그인을 위해서 Client ID와 Client 
 
 위와 같이 부스트캠프 Repository에 Secret 값을 지정해주고, .env 파일의 값들을 Secret으로 옮겨서 넣었다.
 
-![backend_ci_script](https://i.imgur.com/CVsgWnN.png)
+![backend_ci_script](https://i.imgur.com/EBFtKg8.png)
 
 backend.yml 파일도 secrets 값을 이용하도록 스크립트를 바꾸어 주었다. 
 
 하지만 위 작업을 하고 나서도 테스트가 정상적으로 구동되지 않는 문제가 똑같이 발생했다. 검색을 통해서 찾아본 결과, env: 키워드 대신 .env 파일을 스크립트 내부에서 동적으로 생성해주는 방법이 있었다. 혹시 환경변수를 .env 파일을 똑같이 만들어주어야 제대로 dotenv가 적용되는 것일까? Documentation을 읽다 보니 GITHUB_ prefix가 들어간 키워드의 경우 GitHub 자체에서 세팅하는 환경변수와 충돌이 날 수 있어서 사용하면 안된다는 내용을 찾았다. 그렇다면 .env에 들어가는 환경변수 이름을 바꾸어 보아야 할까? 문제를 해결하기 위해서 GITHUB_CLIENT_ID로 쓰던 환경변수명을 CLIENT_ID_GITHUB로 바꾸고, 동적으로 .env 파일을 생성하도록 스크립트를 아래와 같이 바꾸어 보았다. 
 
-![backend_ci_create_env](https://i.imgur.com/E1O8XoP.png)
+![backend_ci_create_env](https://i.imgur.com/GCCi93s.png)
 
 위와 같이 스크립트를 바꾸고 나서도 문제가 해결되지 않았다. 디버깅을 위해서 .env 파일을 생성 직후 cat .env를 이용해서 생성된 .env 파일의 내용을 보도록 스크립트를 수정했다. 
 
-![backend_ci_cat](https://i.imgur.com/w2I32pK.png)
+![backend_ci_cat](https://i.imgur.com/YffvHyI.png)
 ![backend_ci_cat_fail](https://i.imgur.com/aXIBYHa.png)
 
 놀랍게도 .env 파일에서는 모든 환경변수가 빈 string값으로 나타나고 있었다. 순간 GitHub CI가 똑똑해서 secret 값의 접근의 경우 자동으로 값을 가려주는 것이 아닌가? 라는 생각이 들었다. 하지만 스크립트 log는 그렇다고 해도 cat으로 파일내용을 찍은 것까지 GitHub Actions가 가려줄 것 같다는 생각은 들지 않았다. 
 
 오랫동안 왜 secrets에 접근이 이루어지지 않는지 고민하고 찾아보았으나, stackoverflow에도 만족스러운 결과를 찾지 못하고 있었다. 검색을 계속하다가 결국 GitHub의 개발 블로그에서 최근(2020년 8월)에 작성된 [하나의 글](https://github.blog/2020-08-03-github-actions-improvements-for-fork-and-pull-request-workflows/)을 찾을 수 있었다. 이 글을 찬찬히 읽어보니, Repo 내부의 PR이 아닌 외부 Repo에서 보내는 PR의 경우에는 보안 상의 문제로 **secrets 변수의 접근이 허용되지 않는다**는 사실을 찾을 수 있었다. 한참 내가 명령어를 잘못 쓰고있나? 환경변수도 node에 들어가는 것과 운영체제 단위가 다른가? 고민을 한참 했었는데 허탈하게도 이런 제한이 있었던 것이다. 
+
+![no_secret_access](https://i.imgur.com/EVjo2eI.png)
 
 다행히 해당 블로그 글에서는 이 문제가 forking model을 사용하는 수많은 사용자들에게 발생하는 문제였으며, 이것을 고치기 위해서 새로운 개선방법을 도입했다고 나와 있었다. 1번 방법의 경우에는 private repository에서 사용 가능한 세팅으로, 환경설정 탭에서 외부 PR에 대해서도 환경변수 사용을 허용해 주는 세팅이 추가되었다는 방법이었다. 
 
@@ -65,7 +67,7 @@ backend.yml 파일도 secrets 값을 이용하도록 스크립트를 바꾸어 �
 
 위 방법을 사용하기 위해서는 boostcamp-2020/IssueTracker-13 Repo에 이미 키워드가 변경된 backend.yml 파일이 반영되어 있어야 했으나, 팀 그라운드 룰에 따라서 우리는 소스코드 변경을 무조건 PR을 통해서 review를 받고 할 수 있도록 합의했었다. 하지만 스크립트를 변경하는 PR을 보낼 경우, 원본 Repo의 스크립트는 PR에서 secrets를 사용하지 못하기 때문에 테스트 CI가 실패하고, 이 때문에 merge가 불가능했다. Deadlock에 걸린 느낌이 이런 것일까? 어쩔 수 없이 팀원들에게 양해를 구하고, GitHub에서 직접 스크립트 파일을 열어서 직접 파일을 아래와 같이 수정해주었다. 
 
-![CI_events_changed](https://i.imgur.com/GckqdHF.png)
+![CI_events_changed](https://i.imgur.com/m0ZYtGt.png)
 
 위와 같이 변경되자 마자 내가 세팅해놓았던 테스트는 마법같이 동작하게 되었다. 이제 우리는 모든 PR을 돌릴 때마다 npm run test를 통해서 테스트 DB에 접속하고, 테스트 DB를 통해서 API를 독립적으로 검증하고 코드를 merge할 수 있게 되었다. 목요일 내내 붙잡고 있던 문제를 해결하고 테스트에 파란불이 떴을 때 정말 짜릿함을 느꼈다. 결국 몇시간 동안 헤매된 문제가 키워드 하나를 바꿈으로서 해결된 것이다. .env 파일을 생성해주는 것도 결국 별 차이를 만들어낸 일이 아니었고, 결국 pull_request를 pull_request_target으로 7글자를 바꾸어주는 것이 모든 문제의 해결방법이었다. 
 
