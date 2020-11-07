@@ -77,7 +77,7 @@ backend.yml 파일도 secrets 값을 이용하도록 스크립트를 바꾸어 �
 
 또 한번 다시 공식 Documentation의 중요성과, stackoverflow도 결국 모든 답변을 가지고 있는 것이 아니라는 교훈을 얻을 수 있었다. 결국 나와 동일한 문제상황을 겪은 사람에 의존해서 해결하는 방법은 정말 처음보는 문제를 해결하는 데는 아무 도움을 줄 수 없다. 
 
-## PS
+## P.S
 PR을 날릴때마다 테스트 DB에 대한 변경이 누적될텐데, 도대체 어떻게 매번 테스트를 일관성있게 구동할 수 있는 지 궁금해진 독자님들이 있나요? 저희 팀은 [Umzug](https://github.com/sequelize/umzug)을 이용해서 Sequelize Migration을 자동화하고, 테스트가 구동될 때마다 데이터베이스를 자동으로 초기화하고 테스트 데이터를 넣어주고 있습니다. Umzug 또한 [Sequelize의 공식문서](https://sequelize.org/master/manual/migrations.html) 한 구석에서 찾아낸 패키지입니다. 👨
 
 ![umzug](https://i.imgur.com/BsWMrv1.png)
