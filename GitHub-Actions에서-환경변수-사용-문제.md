@@ -61,7 +61,7 @@ backend.yml 파일도 secrets 값을 이용하도록 스크립트를 바꾸어 �
 
 ![CI_events_original](https://i.imgur.com/m9Hn4RB.png)
 
-2번 방법에서 소개하고 있는 키워드인 pull_request_target의 경우에는 위와 달리 destination의 backend.yml 파일을 이용해서 GitHub Actions CI를 구동해주고, 원본 repository의 스크립트는 이미 검증된 파일이기 때문에 secrets에 접근할 수 있도록 허용해 준다고 소개가 되어 있었다. 또한 이 추가된 Event
+2번 방법에서 소개하고 있는 키워드인 pull_request_target의 경우에는 위와 달리 destination의 backend.yml 파일을 이용해서 GitHub Actions CI를 구동해주고, 원본 repository의 스크립트는 이미 검증된 파일이기 때문에 secrets에 접근할 수 있도록 허용해 준다고 소개가 되어 있었다. 
 
 위 방법을 사용하기 위해서는 boostcamp-2020/IssueTracker-13 Repo에 이미 키워드가 변경된 backend.yml 파일이 반영되어 있어야 했으나, 팀 그라운드 룰에 따라서 우리는 소스코드 변경을 무조건 PR을 통해서 review를 받고 할 수 있도록 합의했었다. 하지만 스크립트를 변경하는 PR을 보낼 경우, 원본 Repo의 스크립트는 PR에서 secrets를 사용하지 못하기 때문에 테스트 CI가 실패하고, 이 때문에 merge가 불가능했다. Deadlock에 걸린 느낌이 이런 것일까? 어쩔 수 없이 팀원들에게 양해를 구하고, GitHub에서 직접 스크립트 파일을 열어서 직접 파일을 아래와 같이 수정해주었다. 
 
