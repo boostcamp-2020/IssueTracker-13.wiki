@@ -7,6 +7,12 @@
 |   GitHub 회원가입   |   GET  | /api/auth/github |                          -                          |      -      | GitHub 인증페이지 리디렉션 |
 |   GitHub 로그인   |   GET  | /api/auth/github |                    authtoken       |      -      | (3) |
 
+### 테스트 계정 (Local)
+| 번호| userName | password
+| --- | --- | --- |
+| 1 | junsushin-dev | junsushin-devpw |
+| 2 | parkdit944 | parkdit94pw |
+
 <details>
 <summary> (1) - 회원가입 request body </strong> </summary>
 
