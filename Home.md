@@ -1,3 +1,7 @@
+<div>
+<img src="https://user-images.githubusercontent.com/52442237/98553354-de274180-22e2-11eb-8f37-c5884ad15982.png" width="300" >
+</div>
+
 
 > 그룹 프로젝트 <br>
 > 기간 : 2020/10/26 ~ 2020/11/13 <br>
