@@ -18,7 +18,7 @@
 
 ```javascript
 //apple
-{"authType":"apple", "email": "a@a.com", "name": "junsushin-dev", "appleIdentifier": "000879.axbdedc" }
+{"authType":"apple", "email": "a@a.com", "name": "junsushin-dev", "oAuthId": "000879.axbdedc" }
 
 //local
 {"authType":"local", "email": "a@a.com", "name": "junsushin-dev", "password": "1234" }
@@ -29,7 +29,7 @@
 
 ```javascript
 //apple
-{"authType":"apple", "appleIdentifier": "12341234.abc" }
+{"authType":"apple", "oAuthId": "12341234.abc" }
 
 //local
 {"authType":"local", "email": "a@a.com", "password": "1234" }
