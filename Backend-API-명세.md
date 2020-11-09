@@ -119,7 +119,7 @@
 
 ```json
 {
-    "id" : 1,
+    "id" : [1, 2],
     "isOpen": true, // open
     "isOpen": false // close
 }
