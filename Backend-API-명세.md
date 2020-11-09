@@ -123,6 +123,14 @@
     "isOpen": true, // open
     "isOpen": false // close
 }
+
+또는 
+
+{
+    "id" : 1,
+    "isOpen": true, // open
+    "isOpen": false // close
+}
 ```
 </details>
 
