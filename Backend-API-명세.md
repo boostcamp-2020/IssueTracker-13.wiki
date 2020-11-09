@@ -120,8 +120,8 @@
 ```json
 {
     "id" : 1,
-    "isOpen": true, // open 할 때 사용하세요
-    "isOpen": false // close 할 때 사용하세요
+    "isOpen": true, // open
+    "isOpen": false // close
 }
 ```
 </details>
