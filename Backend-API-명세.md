@@ -114,6 +114,28 @@
 ```
 </details>
 
+<details>
+<summary> (3) </summary>
+
+```json
+{
+    "id" : 1,
+    "isOpen": true, // open 할 때 사용하세요
+    "isOpen": false // close 할 때 사용하세요
+}
+```
+</details>
+
+<details>
+<summary> (4) </summary>
+
+```json
+{
+    "id" : 1,
+}
+```
+</details>
+
 ## Comment
 
 | 의도 | method | URL | query params | request(body) | response(body) |
