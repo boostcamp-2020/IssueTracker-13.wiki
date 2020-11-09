@@ -174,16 +174,22 @@
         "description": "레이블 전체 목록을 볼 수 있는게 어떨까요(수정)",
         "createdAt": "2020-11-03T04:35:19.000Z",
         "updatedAt": "2020-11-03T11:59:29.000Z",
-        "UserId": 1,
-        "IssueId": 1
+        "User": 
+        {
+            "userName": "junsushin-dev",
+            "profile": "https://avatars3.githubusercontent.com/u/32405358?s=400&u=cbda272c344b4c9e35cc1ee452f0bc4eae7e34c3&v=4"
+        }
     },
     {
         "id": 2,
         "description": "긍정적인 기능이네요",
         "createdAt": "2020-11-03T04:35:19.000Z",
         "updatedAt": "2020-11-03T04:35:19.000Z",
-        "UserId": 2,
-        "IssueId": 1
+        "User":
+        {
+            "userName": "parkdit94",
+            "profile": "https://avatars1.githubusercontent.com/u/52442237?s=400&u=48c1ef65d9f5094f65f99e02dd1191656c57425f&v=4"
+        }
     }
 ]
 ```
