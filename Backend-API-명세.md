@@ -8,7 +8,7 @@
 |   GitHub 로그인   |   GET  | /api/auth/github |                    authtoken       |      -      | (3) |
 
 ### 테스트 계정 (Local)
-| 번호| userName | password
+| 번호| email | password
 | --- | --- | --- |
 | 1 | junsushin-dev@boostcamp.com | junsushin-devpw |
 | 2 | parkdit94@boostcamp.com | parkdit94pw |
