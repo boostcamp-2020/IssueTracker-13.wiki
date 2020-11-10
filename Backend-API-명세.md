@@ -39,7 +39,7 @@
 <summary> (3) - response body </strong> </summary>
 
 ```javascript
-{"name":"junsushin-dev", "profile": "xxx.png", token": "jwtabcdefg123"  }
+{"userName":"junsushin-dev", "profile": "xxx.png", token": "jwtabcdefg123"  }
 ```
 
 </details>
@@ -232,18 +232,12 @@
 ```json
 [
     {
-        "id": 1,
         "userName": "junsushin-dev",
-        "password": "junsushin-devpw",
         "profile": "https://avatars3.githubusercontent.com/u/32405358?s=400&u=cbda272c344b4c9e35cc1ee452f0bc4eae7e34c3&v=4",
-        "authType": "local"
     },
     {
-        "id": 2,
         "userName": "parkdit94",
-        "password": "parkdit94pw",
         "profile": "https://avatars1.githubusercontent.com/u/52442237?s=400&u=48c1ef65d9f5094f65f99e02dd1191656c57425f&v=4",
-        "authType": "local"
     },
 ]
 ```
