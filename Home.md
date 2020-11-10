@@ -25,6 +25,7 @@
 - [개발환경](https://github.com/boostcamp-2020/IssueTracker-13/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
 - [API 명세](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Backend-API-%EB%AA%85%EC%84%B8)
 - [DB Model](https://github.com/boostcamp-2020/IssueTracker-13/wiki/DB-Model)
+= [컴포넌트 구분](https://github.com/boostcamp-2020/IssueTracker-13/wiki/Components)
 
 ### 📖 참고자료
 
