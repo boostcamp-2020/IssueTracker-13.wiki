@@ -326,13 +326,13 @@
 <details>
 <summary> (3) </summary>
 
-```javascript
+```json
 {
   "id": 1,
-  "title": "BE", // Optional
-  "description": "Backend", // Optional
-  "color": "#000000", // Optional
-  "backgroundColor": "#05932e" // Optional
+  "title": "BE",
+  "description": "Backend",
+  "color": "#000000",
+  "backgroundColor": "#05932e"
 }
 ```
 </details>
