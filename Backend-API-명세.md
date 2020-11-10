@@ -10,8 +10,8 @@
 ### 테스트 계정 (Local)
 | 번호| userName | password
 | --- | --- | --- |
-| 1 | junsushin-dev | junsushin-devpw |
-| 2 | parkdit944 | parkdit94pw |
+| 1 | junsushin-dev@boostcamp.com | junsushin-devpw |
+| 2 | parkdit94@boostcamp.com | parkdit94pw |
 
 <details>
 <summary> (1) - 회원가입 request body </strong> </summary>
