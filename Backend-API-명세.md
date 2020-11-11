@@ -393,12 +393,13 @@
 <details>
 <summary> (3) </summary>
 
-```json
+```js
 {
   "id": 1,
   "title": "2주차 - Web",
   "description": "2주차 Web Milestone",
   "dueDate": "2020-12-30T00:00:00.000Z",
+  "isOpen" : 0, // false
 }
 ```
 </details>
