@@ -361,6 +361,7 @@
         "title": "1주차 - Web",
         "description": "1주차 Web Milestone",
         "dueDate": "2020-10-30T00:00:00.000Z",
+        "isOpen": 1,
         "allIssueCount": 4,
         "closedIssueCount": 0
     },
@@ -369,6 +370,7 @@
         "title": "1주차 - iOS",
         "description": "1주차 iOS Milestone",
         "dueDate": "2020-10-30T00:00:00.000Z",
+        "isOpen": 1,
         "allIssueCount": 1,
         "closedIssueCount": 0
     }
@@ -384,7 +386,6 @@
   "title": "2주차 - Web",
   "description": "2주차 Web Milestone",
   "dueDate": "2020-12-30T00:00:00.000Z",
-  "isDeleted": false
 }
 ```
 </details>
@@ -398,7 +399,6 @@
   "title": "2주차 - Web",
   "description": "2주차 Web Milestone",
   "dueDate": "2020-12-30T00:00:00.000Z",
-  "isDeleted": false
 }
 ```
 </details>
