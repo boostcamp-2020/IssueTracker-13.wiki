@@ -56,6 +56,7 @@
 |:--------:|:------:|:-----------:|:---------------------------------------------------:|:-------------:|:---------------------:|
 | 전체조회 |   GET  | /api/issues |                          -                          |       -       |          (1)          |
 | 조건조회 |   GET  | /api/issues |  (a) |       -       |          (1)          |
+| 단일조회 | GET | /api/issues/{id} |   |    |   (5)  |
 |   추가   |  POST  | /api/issues |                          -                          |      (2)      | {"message":"success"} |
 |   수정   |   PUT  | /api/issues |                          -                          |      (3)      | {"message":"success"} |
 |   삭제   |   DEL  | /api/issues |                          -                          |      (4)      | {"message":"success"} |
@@ -154,6 +155,69 @@
     "id" : 1
 }
 ```
+</details>
+
+<details>
+<summary> (5) </strong> </summary>
+
+```json
+{
+    "id": 1,
+    "title": "레이블 목록 보기 구현",
+    "isOpen": true,
+    "preview": "레이블 전체 목록을 볼 수 있어야 한다. 2줄까지 보입니다.",
+    "createdAt": "2020-11-11T05:12:42.000Z",
+    "Milestone": {
+        "title": "1주차 - Web"
+    },
+    "author": {
+        "userName": "junsushin-dev"
+    },
+    "Assignee": [
+        {
+            "userName": "junsushin-dev",
+            "profile": "https://avatars3.githubusercontent.com/u/32405358?s=400&u=cbda272c344b4c9e35cc1ee452f0bc4eae7e34c3&v=4"
+        },
+        {
+            "userName": "parkdit94",
+            "profile": "https://avatars1.githubusercontent.com/u/52442237?s=400&u=48c1ef65d9f5094f65f99e02dd1191656c57425f&v=4"
+        }
+    ],
+    "Labels": [
+        {
+            "title": "enhancement",
+            "color": "#000000",
+            "backgroundColor": "#a2eeef"
+        },
+        {
+            "title": "bug",
+            "color": "#FFFFFF",
+            "backgroundColor": "#d73a4a"
+        }
+    ],
+    "Comments": [
+        {
+            "id": 1,
+            "description": "레이블 전체 목록을 볼 수 있는게 어떨까요",
+            "createdAt": "2020-11-11T05:12:42.000Z",
+            "User": {
+                "userName": "junsushin-dev",
+                "profile": "https://avatars3.githubusercontent.com/u/32405358?s=400&u=cbda272c344b4c9e35cc1ee452f0bc4eae7e34c3&v=4"
+            }
+        },
+        {
+            "id": 2,
+            "description": "긍정적인 기능이네요",
+            "createdAt": "2020-11-11T05:12:42.000Z",
+            "User": {
+                "userName": "parkdit94",
+                "profile": "https://avatars1.githubusercontent.com/u/52442237?s=400&u=48c1ef65d9f5094f65f99e02dd1191656c57425f&v=4"
+            }
+        }
+    ]
+}
+```
+
 </details>
 
 ## Comment
