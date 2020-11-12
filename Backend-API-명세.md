@@ -59,6 +59,7 @@
 | 단일조회 | GET | /api/issues/{id} |   |    |   (5)  |
 |   추가   |  POST  | /api/issues |                          -                          |      (2)      | {"message":"success"} |
 |   수정   |   PUT  | /api/issues |                          -                          |      (3)      | {"message":"success"} |
+| 단일수정 |   PUT  | /api/issues/{id} |                          -                          |      (6)      | {"message":"success"} |
 |   삭제   |   DEL  | /api/issues |                          -                          |      (4)      | {"message":"success"} |
 
 - (a) ?isOpen=true&author=junsu&label=iOS&milestone=1주차&commentator=junsu [isOpen, author, label, milestone, comment 관련 query만 가능]
@@ -219,7 +220,37 @@
 ```
 
 </details>
+<details>
+<summary> (6) </strong> </summary>
 
+```json
+{
+    "id": 1,
+    "title": "레이블 목록 보기 구현",
+    "isOpen": true,
+    "Milestone": {
+        "id": 1,
+    },
+    "Assignee": [
+        {
+            "id": 1,
+        },
+        {
+            "id": 3,
+        }
+    ],
+    "Labels": [
+        {
+            "id": 1,
+        },
+        {
+            "id": 3
+        }
+    ],
+}
+```
+
+</details>
 ## Comment
 
 | 의도 | method | URL | query params | request(body) | response(body) |
