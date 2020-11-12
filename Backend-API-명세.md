@@ -319,8 +319,7 @@
 ```json
 {
   "description": "두번째 이슈입니다",
-  "UserId": 1,
-  "IssueId": 2
+  "issueId": 2
 }
 ```
 </details>
