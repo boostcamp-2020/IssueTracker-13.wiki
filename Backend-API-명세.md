@@ -113,11 +113,33 @@
 
 ```json
 {
-    "title": "[#1] 첫번째 이슈입니다",
-    "preview": "preview 입니당",
-    "assigneeIds": [3, 4],
-    "labelIds": [1, 2],
-    "MilestoneId": 1
+  title: 'title11',
+  comment: 'comment22',
+  Assignee: [
+    {
+      id: 2,
+      userName: 'parkdit94',
+      profile: 'https://avatars1.githubusercontent.com/u/52442237?s=400&u=48c1ef65d9f5094f65f99e02dd1191656c57425f&v=4'
+    }
+  ],
+  Labels: [
+    {
+      id: 3,
+      title: 'documentation',
+      description: 'Improvements or additions to documentation',
+      color: '#FFFFFF',
+      backgroundColor: '#0075ca'
+    }
+  ],
+  Milestone: {
+    id: 1,
+    title: '1주차 - Web',
+    description: '1주차 Web Milestone',
+    dueDate: '2020-10-30T00:00:00.000Z',
+    isOpen: 1,
+    allIssueCount: 3,
+    closedIssueCount: 0
+  }
 }
 ```
 </details>
