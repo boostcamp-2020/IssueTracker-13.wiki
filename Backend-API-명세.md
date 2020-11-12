@@ -115,7 +115,7 @@
 {
     "title": "[#1] 첫번째 이슈입니다",
     "preview": "preview 입니당",
-    "assignee": "passwd10",
+    "assigneeIds": [3, 4],
     "labelIds": [1, 2],
     "MilestoneId": 1
 }
