@@ -39,7 +39,7 @@
 <summary> (3) - response body </strong> </summary>
 
 ```javascript
-{"userName":"junsushin-dev", "profile": "xxx.png", token": "jwtabcdefg123"  }
+{"name":"junsushin-dev", "profile": "xxx.png", token": "jwtabcdefg123"  }
 ```
 
 </details>
